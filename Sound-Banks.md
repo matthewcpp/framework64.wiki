@@ -1,4 +1,4 @@
-Sound banks are collections of sound effect files.  These files are sourced from OGG, FLAC, or AIFF files.
+Sound banks are collections of sound effect files.  These files are sourced from OGG files.
 
 For Nintendo64, conversion is provided by the [framework64 Audio Container](https://github.com/matthewcpp/framework64-audio-container).  Additional information is provided in the README for that repo.
 

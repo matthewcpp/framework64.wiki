@@ -1,6 +1,6 @@
 Sound banks are collections of music files.  These files are sourced from MIDI files.  Note: currently this process only supports instruments in the [N64 General Midi Collection](https://github.com/matthewcpp/framework64-audio-container/blob/main/fw64/n64_gm/n64_gm.ins)
 
-For Nintendo64, conversion is provided by the [framework64 Audio Container](https://github.com/matthewcpp/framework64-audio-container).  Additional information is provided in the README for that repo.
+For Nintendo64, conversion is provided by the [framework64 Audio Container](https://github.com/matthewcpp/framework64-audio-container).  Additional information is provided in the README for that repo.  For desktop build, the midi is synthesized to OGG during the build process.
 
 When specifying music banks in the asset manifest the following properties are supported:
 Property | Required | Description

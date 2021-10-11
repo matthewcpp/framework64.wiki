@@ -1,3 +1,4 @@
+### Single Images
 Image assets are used for sprites and texture maps.  The preferred file format is PNG however most common formats are supported.  Note that an image can represent a series of "frames" which can be used for animation purposes.
 
 When specifying images in the asset manifest the following properties are supported:

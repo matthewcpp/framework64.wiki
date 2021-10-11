@@ -9,7 +9,7 @@ Currently, the following asset types are supported:
 - [[Raw Files]]
 
 ### JSON Manifest File
-The assets for your project are described using an asset manifest file.  This file contains the source location and relevant settings that accompany it.  Each asset type has a corresponding section of the manifest file.  All sections are optional and may be omitted.
+The assets for your project are described using an asset manifest file.  Each asset type has a corresponding section of the manifest file.  All sections are optional and may be omitted if you do not need to use assets of that type.  Note, all paths in this file are relative to the assent manifest file. 
 The following defines a very simple asset manifest file:
 
 ```json

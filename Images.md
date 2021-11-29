@@ -59,7 +59,7 @@ Alternatively, the same atlas may be constructed using the following JSON:
 ```json
 {
 "name": "fire_sprite",
-"frameDir": "fire_sprite,
+"frameDir": "fire_sprite",
 "hslices": 10,
 "vslices": 1,
 "frameSize": "128x128",

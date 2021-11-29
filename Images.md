@@ -22,12 +22,14 @@ An example of converting an image:
 ### Creating an Atlas
 An atlas may also be created from a series of images.  The pipeline will assemble them into a grid starting at the top left.  Note that when creating an atlas all frames should be the same size.
 
-When creating an atlas, all of the options for images above apply except `src`.  The following additional options are available:
+When creating an atlas, all of the options for images above apply except `src`. The following additional options are available:
 Option | Required | Description
 -------|----------|------------
-frames | yes | specifies the list of images to use for the atlas
+frames | yes* | specifies the list of images to use for the atlas.  When this property is specified, the order of the frames will correspond to their position in the specified array
+frameDir | yes* | specifies a directory containing image files to use for the atlas.  When this property is specified, the order of the frames will be constructed using the alphabetical name of the
 frameSize | yes | specifies the size of each image in the atlas
 
+When creating an atlas you must specify either the `frames` or the `frameDir` attribute on the image element.
 
 An example of creating an atlas:
 ```json
@@ -45,6 +47,19 @@ An example of creating an atlas:
     "fire_sprite/fireB0023.png",
     "fire_sprite/fireB0025.png"
 ],
+"hslices": 10,
+"vslices": 1,
+"frameSize": "128x128",
+"resize": "320x32",
+"format": "rgba32"
+}
+```
+
+Alternatively, the same atlas may be constructed using the following JSON:
+```json
+{
+"name": "fire_sprite",
+"frameDir": "fire_sprite,
 "hslices": 10,
 "vslices": 1,
 "frameSize": "128x128",

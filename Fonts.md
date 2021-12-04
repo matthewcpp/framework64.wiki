@@ -33,7 +33,7 @@ name | yes | a name to use in the asset definition
 sourceString | yes | a string containing the glyphs to encode in the font.  It is important to note that the number of characters in this string **must** match the number of frames in the source image.  Additionally, the order of the characters in the string should correspond to the frame numbers in the image.
 
 
-An example of converting a font:
+An example of converting an image based font:
 ```json
 {
     "image": {
@@ -45,5 +45,30 @@ An example of converting a font:
     },
     "name": "Mario64",
     "sourceString": " \"'0123456789?abcdefghijklmnopqrstuvwxyz"
+}
+```
+
+An example of converting an image based font from a specific set of tiles:
+```
+{
+    "image": {
+        "name": "title_font_image",
+        "frames": [
+            "fire_font/let_sp.png",
+            "fire_font/let_c.png",
+            "fire_font/let_e.png",
+            "fire_font/let_i.png",
+            "fire_font/let_l.png",
+            "fire_font/let_n.png",
+            "fire_font/let_r.png",
+            "fire_font/let_s.png",
+            "fire_font/let_t.png"
+        ],
+        "frameSize": "32x32",
+        "hslices": 3,
+        "vslices": 3
+    },
+    "name": "title_font",
+    "sourceString": " ceilnrst"
 }
 ```

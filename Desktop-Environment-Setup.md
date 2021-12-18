@@ -16,5 +16,5 @@ cd /some/path/to/vcpkg
 
 Set an environment variable with the path to vcpkg:
 1. Open the file: `~/.zshenv` in a text editor.  Create it if it does not already exist.
-1. Add the line: `export VCPKG_DIR=/path/to/vcpkg` to the bottom of the file.
+1. Add the line: `export VCPKG_DIR=/some/path/to/vcpkg` to the bottom of the file.
 1. Update environment variables: `source ~/.zshenv`

@@ -1,5 +1,20 @@
 This page will get you started developing for desktop.  You will need to have VSCode, Docker, Node.js and CMake installed on your system.
 
+### Windows
+
+Clone and bootstrap vcpkg using the following commands
+
+```shell script
+git clone https://github.com/microsoft/vcpkg.git C:\some\path\to\vcpkg
+cd C:\some\path\to\vcpkg
+./bootstrap-vcpkg.bat
+```
+
+Set an environment variable with the path to vcpkg:
+1. Open Windows Explorer and Right click on `This PC` and select `Properties" from the popup menu.
+1. Select `Advanced System Settings` and then click the `Environment Variables...` button in the popup window
+1. Add a new user variable named `VCPKG_DIR` with value: `C:\some\path\to\vcpkg`
+
 ### Mac OS
 Begin by ensuring that you have homebrew installed.  Install the needed dependency:
 ```shell script

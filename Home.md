@@ -1,4 +1,4 @@
 Welcome to the framework64 wiki!
 
-[[Cmake Platforms]]
+[[Cmake Platforms]] 
 [[Asset Pipeline]]

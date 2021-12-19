@@ -1,6 +1,6 @@
 Welcome to the framework64 wiki!
 
-[[Desktop Environment Setup]]  
-[[N64 Building and Running]]  
+[[Building For N64]]  
+[[Building For Desktop]]  
 [[Cmake Platforms]]  
 [[Asset Pipeline]]

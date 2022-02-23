@@ -12,5 +12,5 @@ In order to add support for a new save file type in the desktop build, the follo
 If new save types beyond the basic EEPROM ones are added they will need to be added to the if statement in `framework64.modernsdk.cmake` and the rom header string updated accordingly.
 
 For N64 the following values are accepted and written into the ROM header so that the everdrive can emulate the storage:
-- `N64_EEPROM4k`
-- `N64_EEPROM16k`
+- `N64_EEPROM_4k`
+- `N64_EEPROM_16k`

@@ -17,7 +17,7 @@ cd mygame
 npm install @matthewcpp/framework64-cli
 npx framework64-cli create
 ```
-By default the project is configured in the working directory.  The directory name is used as the game name.  Refer to the package Readme of all available command options.
+By default the project is configured in the working directory.  The directory name is used as the game name.  Refer to the [framework64-cli Readme](https://github.com/matthewcpp/framework64-cli#readme) for all available command options.
 
 One the project is configured you are ready to being development.  For N64 run the following command to copy the VSCode devcontainer:
 ```bash

@@ -13,7 +13,7 @@ cd C:\some\path\to\vcpkg
 Set an environment variable with the path to vcpkg:
 1. Open Windows Explorer and Right click on `This PC` and select `Properties" from the popup menu.
 1. Select `Advanced System Settings` and then click the `Environment Variables...` button in the popup window
-1. Add a new user variable named `VCPKG_DIR` with value: `C:\some\path\to\vcpkg`
+1. Add a new user variable named `VCPKG_DIR` with value: `C:\some\path\to\vcpkg`.  Note: if it is open, you will need to close and reopen VSCode after doing this.
 
 ### Mac OS
 Begin by ensuring that you have homebrew installed.  Install the needed dependency:

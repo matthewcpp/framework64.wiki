@@ -35,3 +35,13 @@ Consider an expanded view of the hierarchy above:
 
 In examining the image we can see that each chunk contains a *Scene* node and some contain optional collider nodes.
 
+### Scene Nodes
+
+All children of a Scene Node will be represented as `fw64Nodes` with their transform setup when the level is loaded into the game engine.  Nodes with mesh data will automatically have their mesh property set.
+
+Consider the scene nodes of the Lava Pit:  
+![image](https://user-images.githubusercontent.com/2367648/188316187-f2c1ba5c-b27f-4b0e-9030-f3f056118e08.png)
+![image](https://user-images.githubusercontent.com/2367648/188316547-536c14c4-ab03-4277-b3b3-51bc7bea751e.png)
+
+
+

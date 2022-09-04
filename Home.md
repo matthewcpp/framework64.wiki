@@ -7,6 +7,9 @@ For Developers:
 [[Building For Desktop]]   
 [[Asset Pipeline]]
 
+For Artists:  
+[[Building Levels]]
+
 For Contributors:  
 [[Cmake Platform Specific Details]]  
 [[Adding a New Save File Type]]

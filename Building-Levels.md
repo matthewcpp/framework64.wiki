@@ -43,5 +43,26 @@ Consider the scene nodes of the Lava Pit:
 ![image](https://user-images.githubusercontent.com/2367648/188316187-f2c1ba5c-b27f-4b0e-9030-f3f056118e08.png)
 ![image](https://user-images.githubusercontent.com/2367648/188316547-536c14c4-ab03-4277-b3b3-51bc7bea751e.png)
 
+You can see that the scene contains a mix of empty and mesh nodes.  During level processing a header file will be generated which will allow you to access specific nodes in code.
+
+### Node Properties
+
+There are a few properties which can be placed on nodes.  Properties are added using "Custom Properties" in a node's "Object Properties Panel".   
+
+| Property Name| Description|
+| --- | ----------- |
+| Layers| Space separated list of layers to assign this object to.  These layers can be used for raycasting or collision related queries|
+| Collider|  Contains the name of a Collider to use as a custom collision mesh|
+
+Consider the properties for the walls of the fire pit:  
+![image](https://user-images.githubusercontent.com/2367648/188317154-f27d72ff-8c56-4804-9904-21c85bfb93ca.png)
+
+We can see here that this node is part of the walls layer and uses the Lava Pit Walls Collision mesh.
+
+### Collision Mesh Nodes
+
+Children of the Colliders node contain meshes that can be used as custom collision object.  The transform of collision mesh nodes is ignored during processing so they may be positioned anywhere in the blender scene.
+
+
 
 

@@ -2,6 +2,7 @@ Levels are loaded as GLTF files with a specific structure.  This instructs the p
 
 A level is a collection of individual scenes or "chunks" of static data that may be loaded and unloaded individually.  These chunks are defined by the scene's object hierarchy.  Naturally a level must contain at least one chunk.
 
+
 ### Simple level example
 
 This text will reference a simple level built in blender to illustrate basic features of the level pipeline.  
@@ -63,6 +64,6 @@ We can see here that this node is part of the walls layer and uses the Lava Pit 
 
 Children of the Colliders node contain meshes that can be used as custom collision object.  The transform of collision mesh nodes is ignored during processing so they may be positioned anywhere in the blender scene.
 
-
-
-
+### Notes on exporting
+When exporting the level from blender, ensure that you have checked _Include -> Custom Properties_ from the export options.  
+![image](https://user-images.githubusercontent.com/2367648/188391191-4e6f6787-e1f8-48b5-b7e6-0043f85b5303.png)

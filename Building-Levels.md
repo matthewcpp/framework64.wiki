@@ -64,6 +64,21 @@ We can see here that this node is part of the walls layer and uses the Lava Pit 
 
 Children of the Colliders node contain meshes that can be used as custom collision object.  The transform of collision mesh nodes is ignored during processing so they may be positioned anywhere in the blender scene.
 
+### Adding Custom Bounding Boxes
+
+It is likely that you may not want the bounding box of a mesh node determined by the mesh itself.  This is accomplished by adding a child node whose name begins with `Box` to the mesh node.  The position and scale of this node will  be used as the center and extents of the node's bounding.
+
+  
+![image](https://user-images.githubusercontent.com/2367648/188949441-c709edbe-0df6-4dfc-abb6-80007091fb4c.png)  
+![image](https://user-images.githubusercontent.com/2367648/188949815-d2c97019-24a1-44bb-b781-322e50b02537.png)  
+
+
+It is important to note that the values on this node are interpreted in local space, meaning they will be transformed along with the mesh.  
+
+In blender, for box to line up as expected, be sure to select "Object (Without Inverse)" when performing the parenting operation.
+![image](https://user-images.githubusercontent.com/2367648/188949197-1f1fd6fc-ccac-42b3-9251-9e7a15be80cb.png)
+
+
 ### Notes on exporting
 When exporting the level from blender, ensure that you have checked _Include -> Custom Properties_ from the export options.  
 ![image](https://user-images.githubusercontent.com/2367648/188391191-4e6f6787-e1f8-48b5-b7e6-0043f85b5303.png)

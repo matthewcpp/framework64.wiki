@@ -75,7 +75,7 @@ It is likely that you may not want the bounding box of a mesh node determined by
 
 It is important to note that the values on this node are interpreted in local space, meaning they will be transformed along with the mesh.  
 
-In blender, for box to line up as expected, be sure to select "Object (Without Inverse)" when performing the parenting operation.
+In blender, for box to line up as expected, be sure to select "Object (Without Inverse)" when performing the parenting operation.  
 ![image](https://user-images.githubusercontent.com/2367648/188949197-1f1fd6fc-ccac-42b3-9251-9e7a15be80cb.png)
 
 

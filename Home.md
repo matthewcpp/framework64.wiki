@@ -8,7 +8,8 @@ For Developers:
 [[Asset Pipeline]]
 
 For Artists:  
-[[Building Levels]]
+[[Building Levels]]  
+[[Shading Modes]]
 
 For Contributors:  
 [[Cmake Platform Specific Details]]  

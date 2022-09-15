@@ -3,7 +3,7 @@ Shading Modes specify the settings to use when the object is rendered.
 ### Asset Preparation
 
 During export, the system will determine a defult shading mode to use based on a primitive's attributes and material.
-This value can be overridden by assigning the `renderMode` custom attribute to the material.  The value specified in the custom property field should contain a value from the `Name` field below.
+This value can be overridden by assigning the `shadingMode` custom attribute to the material.  The value specified in the custom property field should contain a value from the `Name` field below.
 
 ![image](https://user-images.githubusercontent.com/2367648/190394633-15febb61-b3b2-4766-8f78-d59ea864191a.png)  
 

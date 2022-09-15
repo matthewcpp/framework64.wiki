@@ -1,8 +1,8 @@
-Shading Modes specify the settings to use when the object is rendered.  
+A material's shading mode determines how a mesh will be drawn by the renderer.
 
 ### Asset Preparation
 
-During export, the system will determine a defult shading mode to use based on a primitive's attributes and material.
+During export, the system will determine a default shading mode to use based on a primitive's attributes and material.
 This value can be overridden by assigning the `shadingMode` custom attribute to the material.  The value specified in the custom property field should contain a value from the `Name` field below.
 
 ![image](https://user-images.githubusercontent.com/2367648/190394633-15febb61-b3b2-4766-8f78-d59ea864191a.png)  
@@ -19,3 +19,5 @@ A material's shading mode can be changed at runtime by using the `fw64_material_
 | Name| Code Define |Description |
 | ----------- | ----------- | ----------- |
 | UnlitTextured| FW64_SHADING_MODE_UNLIT_TEXTURED| Geometry is rendered with texture mapping and no lighting.|
+| Sprite| FW64_SHADING_MODE_SPRITE| Geometry is rendered as a 2D sprite.|
+| Line| FW64_SHADING_MODE_LINE| 3d Line rendering.|

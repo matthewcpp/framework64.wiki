@@ -18,6 +18,9 @@ A material's shading mode can be changed at runtime by using the `fw64_material_
 
 | Name| Code Define |Description |
 | ----------- | ----------- | ----------- |
-| UnlitTextured| FW64_SHADING_MODE_UNLIT_TEXTURED| Geometry is rendered with texture mapping and no lighting.|
-| Sprite| FW64_SHADING_MODE_SPRITE| Geometry is rendered as a 2D sprite.|
+| UnlitVertexColor| FW64_SHADING_MODE_UNLIT_VERTEX_COLORS | Color = VertexColor * Material Color|
+| UnlitTextured| FW64_SHADING_MODE_UNLIT_TEXTURED| Color = Vertex Color * Texture Color|
+|Gouraud| FW64_SHADING_MODE_GOURAUD| Color = Lighting Shading * Material Color|
+|GouraudTextured| FW64_SHADING_MODE_GOURAUD_TEXTURED | Color = Lighting Shading * Texture Color|
+| Sprite| FW64_SHADING_MODE_SPRITE| Color = Texture Color * Material Color|
 | Line| FW64_SHADING_MODE_LINE| 3d Line rendering.|

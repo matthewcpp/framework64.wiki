@@ -15,3 +15,9 @@ You will also need a `pifdata.bin` file to run the ROMs.
 1. From the Visual Studio Code Run and Debug Panel click the gear icon to edit `launch.json`.  Change the pats in the `program` and `execFile` sections to the correct path of the ROM you are debugging.
 1. Save the file and click the green triangle to start debugging.
 
+### Viewing Data Array via Pointer in VSCode:
+Add an expression such as this to the watch window:
+```
+*(fw64Node(*)[15])scene->nodes
+```
+

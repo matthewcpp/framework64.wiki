@@ -50,10 +50,12 @@ You can see that the scene contains a mix of empty and mesh nodes.  During level
 
 There are a few properties which can be placed on nodes.  Properties are added using "Custom Properties" in a node's "Object Properties Panel".   
 
-| Property Name| Description|
-| --- | ----------- |
-| Layers| Space separated list of layers to assign this object to.  These layers can be used for raycasting or collision related queries|
-| Collider|  Contains the name of a Collider to use as a custom collision mesh|
+| Property Name| Type | Description|
+| --- | ---| ----------- |
+| layers|String|Space separated list of layers to assign this object to.  These layers can be used for raycasting or collision related queries|
+| collider|String|Contains the name of a Collider to use as a custom collision mesh|
+| data|Integer|Numeric value that will be places into the `data` struct of the node in game.  This can be useful for a number of things such a denoting the type of the object this node represents|
+| mesh|String|Specifies a mesh override.  Currently the only supported value is `none` which will tell the pipeline to ignore the mesh attached to this node.|
 
 Consider the properties for the walls of the fire pit:  
 ![image](https://user-images.githubusercontent.com/2367648/188317154-f27d72ff-8c56-4804-9904-21c85bfb93ca.png)

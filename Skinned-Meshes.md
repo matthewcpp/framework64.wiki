@@ -12,3 +12,15 @@ Property | Required | Description
 src | yes | specifies the path of the source gltf file
 animations | no| specifies an array of animations that will be exported from the file.  All others not listed in this array will ignored. By default all animations in the file will be exported.
 animationOnly| no | boolean value indicating wheter the mesh data should be exported.  This option is useful if you have a file with many animations and want to export multiple animation data assets with specific animations.  The default value is `false`.
+
+An example of converting a Skinned Mesh:  
+```json
+{
+    "src": "catherine/catherine.gltf",
+    "animations": [
+        "Idle",
+        "Run",
+        "Attack"
+    ]
+}
+```

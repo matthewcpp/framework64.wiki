@@ -1,12 +1,13 @@
 The framework64 Asset pipeline is responsible for taking raw assets and converting them into a platform specific format.  The pipeline takes as input a JSON manifest file and will output both the converted assets and a header file for use in your game.
 
 Currently, the following asset types are supported:
-- [[Images]]
 - [[Fonts]]
+- [[Images]]
 - [[Meshes]]
-- [[Sound Banks]]
 - [[Music Banks]]
 - [[Raw Files]]
+- [[Skinned-Meshes]]
+- [[Sound Banks]]
 
 ### JSON Manifest File
 The assets for your project are described using an asset manifest file.  Each asset type has a corresponding section of the manifest file.  All sections are optional and may be omitted if you do not need to use assets of that type.  Note, all paths in this file are relative to the assent manifest file. 

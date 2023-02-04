@@ -10,6 +10,7 @@ For Developers:
 For Artists:  
 [[Building Levels]]  
 [[Shading Modes]]
+[[Image Formats]]
 
 For Contributors:  
 [[Cmake Platform Specific Details]]  

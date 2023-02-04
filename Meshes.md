@@ -11,3 +11,7 @@ An example of converting a mesh:
     "src": "blue_cube/blue_cube.gltf"
 },
 ```
+
+### Specifying Properties for Image Assets
+
+To specify properties for specific images associated with a mesh, place a file named `images.json` in the same directory as the mesh's `gltf` file.  This file should consist of a top level array describing relevant images.  For specific information on supported Image properties refer to:  [[Images]].  Note: the paths specified in this file are relative to the directory containing the `images.json` file.

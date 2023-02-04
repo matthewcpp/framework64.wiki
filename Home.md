@@ -9,7 +9,7 @@ For Developers:
 
 For Artists:  
 [[Building Levels]]  
-[[Shading Modes]]
+[[Shading Modes]]  
 [[Image Formats]]
 
 For Contributors:  

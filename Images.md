@@ -28,6 +28,8 @@ Option | Required | Description
 frames | yes* | specifies the list of images to use for the atlas.  When this property is specified, the order of the frames will correspond to their position in the specified array
 frameDir | yes* | specifies a directory containing image files to use for the atlas.  When this property is specified, the order of the frames will be constructed using the alphabetical name of the
 frameSize | yes | specifies the size of each image in the atlas
+hslices | yes | specifies the number of horizontal tiles in the atlas
+vslices | yes | specifies the number of vertical tiles in the atlas
 
 When creating an atlas you must specify either the `frames` or the `frameDir` attribute on the image element.
 

@@ -12,7 +12,10 @@ This file contains platform specific configuration logic such as setting toolcha
 
 This function should perform all platform specific configuration of the framework64 library.  This is a good place to set options that all games will inherit as part of their build process.
 
-This function should ensure that the asset include directory is set on the framework64 target via `target_include_directories`
+This function should perform the following tasks: 
+- Ensure that the asset include directory is set on the framework64 target via `target_include_directories`
+- Define the `FW64_PLATFORM_IS_64_BIT` if applicable.
+
 
 #### create_game
 

@@ -39,3 +39,17 @@ Place the `.devcontainer.json` file for the platform should live here.
 
 ### config script
 Add the new function for the platform to the `scripts/ConfigureEnvironment.js` script.  This function should install the `devcontainer.json file` into the repo's root directory.
+
+## Asset Pipeline Configurations
+
+Platform specific files should be placed in a new directory of the `pipeline` folder.
+
+### BuildInfo.js
+
+Add an entry in this function for your platform which sets the `buildInfo.target` property.  If it is a 64 bit platform, then add the target to the `x64Targets` array.
+
+### PrepareAssets.js
+Add a call to the function defined above here.
+
+### Pipeline.js
+Add an entry to the switch statement that loads the top level processing function from the platform specific pipeline files.

@@ -13,5 +13,5 @@ For Artists:
 [[Image Formats]]
 
 For Contributors:  
-[[Cmake Platform Specific Details]]  
+[[Adding A New Supported Platform]]  
 [[Adding a New Save File Type]]

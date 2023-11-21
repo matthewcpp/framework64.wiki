@@ -3,7 +3,7 @@ Supporting a new platform will require the creation of a new toolchain or platfo
 
 ### configure_platform.cmake
 
-This file contains platform specific configuration logic such as setting toolchain files or including other platform specific cmake file.  This file is automatically included before any `project` call is made.  Add a new entry here which will
+This file contains platform specific configuration logic such as setting toolchain files or including other platform specific CMake file.  This file is automatically included before any `project` call is made.  Add a new entry here which will
 
 ### platform specific cmake include file
 
@@ -23,7 +23,15 @@ This function performs all of the platform specific work to configure the creati
 
 This function should ensure that the platform specific main file is compiled into the game.
 
-## Environment Configuration
+## VSCode Configuration
+
+### c_cpp_properties.json
+Add a new entry to the array of configurations.  In most cases this should be a straightforward copy/paste of other entries
+
+### cmake-variants.json
+Add a new entry to the "platform" object.  In most cases this should be a straightforward copy/paste of other entries, however if there are any platform dependent CMake arguments that need to be passed in, they can be added here.
+
+## Docker Configuration
 
 ### config directory
 This directory contains the configuration files for each supported platform.  Create a new directory here with the platform name.

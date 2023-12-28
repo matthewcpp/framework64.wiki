@@ -19,14 +19,14 @@ npx framework64-cli create
 ```
 By default the project is configured in the working directory.  The directory name is used as the game name.  Refer to the [framework64-cli Readme](https://github.com/matthewcpp/framework64-cli#readme) for all available command options.
 
-For N64 run the following command to copy the VSCode devcontainer for the N64 modern SDK:
-```bash
-npm run configure-environment-n64-modernsdk
-```
-
 Install the asset pipeline dependencies:
 ```bash
 npm install
+```
+
+For N64 run the following command to copy the VSCode devcontainer for the N64 modern SDK:
+```bash
+npm run configure_environment n64_libultra
 ```
 
 Build game assets:
@@ -34,4 +34,4 @@ Build game assets:
 npm run prepare-game-assets n64 
 ```
 
-One the project is configured you are ready to being development by opening the project folder in VS Code
+One the project is configured you are ready to begin development by opening the project folder in VS Code

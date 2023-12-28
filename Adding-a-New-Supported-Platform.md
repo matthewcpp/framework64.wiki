@@ -53,3 +53,6 @@ Add a call to the function defined above here.
 
 ### Pipeline.js
 Add an entry to the switch statement that loads the top level processing function from the platform specific pipeline files.
+
+## Starter Game Configuration
+Update VS code code folder with new entries for `c_cpp_properties.json` and `cmake-variants.json`

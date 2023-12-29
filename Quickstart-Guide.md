@@ -31,7 +31,7 @@ npm run configure_environment n64_libultra
 
 Build game assets:
 ```bash
-npm run prepare_game_assets n64_libultra
+npm run prepare_assets n64_libultra
 ```
 
 One the project is configured you are ready to begin development by opening the project folder in VS Code

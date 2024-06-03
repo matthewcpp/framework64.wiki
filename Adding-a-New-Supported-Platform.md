@@ -23,6 +23,15 @@ This function performs all of the platform specific work to configure the creati
 
 This function should ensure that the platform specific main file is compiled into the game.
 
+This function should accept the following Parameters:
+| Name| Type|Description|
+| ----| ----|-----------|
+|ALL_WARNINGS_AS_ERRORS| Option| Enables all warnings and treats them as errors|
+|EXTRA_LIBS| Multi Value| additional libraries to link with the game|
+|SAVE_FILE_TYPE| Single Value| The type of save data to use for this game|
+|SOURCES| Multi Value| All the game specific sources for the game|
+|TARGET| Single Value| The name of the game to create|
+
 ## VSCode Configuration
 
 ### c_cpp_properties.json

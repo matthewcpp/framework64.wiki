@@ -28,6 +28,7 @@ This function should accept the following Parameters:
 | ----| ----|-----------|
 |ALL_WARNINGS_AS_ERRORS| Option| Enables all warnings and treats them as errors|
 |EXTRA_LIBS| Multi Value| additional libraries to link with the game|
+|GAME_HEADER_PATH| Single Value| path to the header file which contains the Game struct.  If not specified, "game.h" is used|
 |SAVE_FILE_TYPE| Single Value| The type of save data to use for this game|
 |SOURCES| Multi Value| All the game specific sources for the game|
 |TARGET| Single Value| The name of the game to create|

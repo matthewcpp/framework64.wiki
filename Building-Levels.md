@@ -51,6 +51,8 @@ If you know that you will need additional static scene objects at runtime you ma
 
 | Property Name| Description|
 | --- | ----------- |
+|extraMeshes| will allocate additional mesh slots when loading|
+|extraMeshInstances| will allocate additional mesh instances when loading|
 |extraColliders| will allocate additional collider objects when loading|
 
 ### Node Properties

@@ -46,6 +46,13 @@ Consider the scene nodes of the Lava Pit:
 
 You can see that the scene contains a mix of empty and mesh nodes.  During level processing a header file will be generated which will allow you to access specific nodes in code.
 
+### Scene Extras
+If you know that you will need additional static scene objects at runtime you may specify additional quantities on the scene node.  The following custom properties may be attached to a scene node:
+
+| Property Name| Description|
+| --- | ----------- |
+|extraColliders| will allocate additional collider objects when loading|
+
 ### Node Properties
 
 There are a few properties which can be placed on nodes.  Properties are added using "Custom Properties" in a node's "Object Properties Panel".   

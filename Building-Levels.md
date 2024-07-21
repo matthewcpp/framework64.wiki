@@ -65,7 +65,7 @@ There are a few properties which can be placed on nodes.  Properties are added u
 | Property Name| Type | Description|
 | --- | ---| ----------- |
 | layers|String|Space separated list of layers to assign this object to. These layers can be used for raycasting or collision related queries|
-| collider|String|Contains the name of a Collider to use as a custom collision mesh. Specifying a value of `none` will not generate a collider even if the node has a mesh attached to it.|
+| collider|String|Contains the name of a Collider to use as a custom collision mesh. Specifying a value of `none` will not generate a collider even if the node has a mesh attached to it. Specifying a value of `transform` will create a box collider based on the node's transform.  The position will be used as the box center, and scale as the extents.|
 | data|Integer|Numeric value that will be places into the `data` struct of the node in game.  This can be useful for a number of things such a denoting the type of the object this node represents|
 | mesh|String|Specifies a mesh override.  Currently the only supported value is `none` which will tell the pipeline to ignore the mesh attached to this node.|
 

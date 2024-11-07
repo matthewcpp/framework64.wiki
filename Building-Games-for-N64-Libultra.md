@@ -2,13 +2,16 @@
 Ensure that you have the [Remote Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) and [Cmake Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools) extensions installed.
 
 ### Configure the Development Container
-From the root of the framework64 repo copy `config/n64.modensdk/n64.modernsdk.devcontainer.json` to `.devcontainer.json` in the root of your repo.
+From the root of the framework64 repo run the following command:
+```shell script
+npm run configure_platform n64_libultra
+```
 
 ### Build assets
 
 Begin by building the assets.  From the repository main directory run the following command:
 ```shell script
-npm run prepare-n64-assets
+npm run prepare_assets n64_libultra
 ```
 
 ### Building with Visual Studio Code:

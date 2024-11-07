@@ -1,17 +1,19 @@
 Welcome to the framework64 wiki!
 
-For Developers:  
+### Getting Started:  
 [[Quickstart Guide]]  
 [[Building For N64]]  
-[[Debugging N64 Roms with CEN64]]  
-[[Building For Desktop]]   
-[[Asset Pipeline]]
+[[Building For Desktop]]  
 
-For Artists:  
-[[Building Levels]]  
+### Debugging:
+[[Debugging N64 Roms with CEN64]]  
+
+### Assets:
+[[Asset Pipeline]]   
+[[Building Levels]]   
 [[Shading Modes]]  
 [[Image Formats]]
 
-For Contributors:  
+### Developer Notes:  
 [[Adding A New Supported Platform]]  
 [[Adding a New Save File Type]]

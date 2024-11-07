@@ -8,8 +8,11 @@ Welcome to the framework64 wiki!
 ### Debugging:
 [[Debugging N64 Roms with CEN64]]  
 
-### Assets:
+### Pipeline:
 [[Asset Pipeline]]   
+[[Creating Asset Pipeline Plugins]]
+
+### Art:
 [[Building Levels]]   
 [[Shading Modes]]  
 [[Image Formats]]

@@ -3,7 +3,7 @@ Welcome to the framework64 wiki!
 ### Getting Started:  
 [[Quickstart Guide]]  
 [[Building Games For N64]]  
-[[Building For Desktop]]  
+[[Building Games For Desktop]]  
 
 ### Debugging:
 [[Debugging N64 Roms with CEN64]]  

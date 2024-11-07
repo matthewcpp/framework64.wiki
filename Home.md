@@ -2,7 +2,7 @@ Welcome to the framework64 wiki!
 
 ### Getting Started:  
 [[Quickstart Guide]]  
-[[Building For N64]]  
+[[Building Games For N64]]  
 [[Building For Desktop]]  
 
 ### Debugging:

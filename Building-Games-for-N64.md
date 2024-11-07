@@ -22,7 +22,8 @@ npm run prepare_assets <n64_library>
 [[images/n64-vscode-kit-selection.png]]
 1. Set the CMake Variant to Debug + <n64_library>.  The build variant can be changed by clicking on the icon of a 'i' with a circle around it.  
 [[images/n64-vscode-varaint-selection.png]]
-1. Bring up VS Code Command Palette (`Ctrl/Cmd + Shift + P`) and run CMake: configure
+1. Bring up VS Code command palette (`Ctrl/Cmd + Shift + P`) and run `CMake: Configure`.
 1. The build target my default to ``[ALL_BUILD]`.  You can leave this selected to build everything or click that button to select an individual target to build.
+1. Build the Rom by running `CMake: Build` from the command palette or bly clicking the build button in the status bar.
 
 All roms will be placed in the `build_<n64_library>/bin` directory.

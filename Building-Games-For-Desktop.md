@@ -5,6 +5,7 @@ Additionally install the [CMake Tools VSCode extension](https://marketplace.visu
 
 ### Open and Configure the project:
 - Open up the repository root folder in Visual Studio Code.
+- In VSCode, from the kit selection menu of the CMake extension, Select the amd64 configuration for your compiler.
 - Bring up VS Code Command Palette (`Ctrl/Cmd + Shift + P`) and run CMake: configure
 
 ### Build assets

@@ -18,8 +18,7 @@ A material's shading mode can be changed at runtime by using the `fw64_material_
 
 | Name| Code Define |Description |
 | ----------- | ----------- | ----------- |
-| VertexColor| FW64_SHADING_MODE_VERTEX_COLOR | No lighting calculations performed. Color = VertexColor * Material Color|
-| VertexColorTextured| FW64_SHADING_MODE_VERTEX_COLOR_TEXTURED| No lighting calculations performed. Color = Vertex Color * Texture Color|
-|Gouraud| FW64_SHADING_MODE_GOURAUD| Color = Lighting calculations performed. Color = Shade value * Material Color|
-|GouraudTextured| FW64_SHADING_MODE_GOURAUD_TEXTURED | Lighting calculations performed. Color = Sade Value * Texture Color|
-| UnlitTextured| FW64_SHADING_MODE_UNLIT_TEXTURED| No lighting calculations performed. Color = Texture Color * Material Color|
+| Unlit| FW64_SHADING_MODE_UNLIT | No lighting calculations performed. Color = VertexColor * Material Color|
+| UnlitTextured| FW64_SHADING_MODE_UNLIT_TEXTURED| No lighting calculations performed. Color = Vertex Color * Texture Color|
+|Lit| FW64_SHADING_MODE_LIT| Color = Lighting calculations performed. Color = Shade value * Material Color|
+|LitTextured| FW64_SHADING_MODE_LIT_TEXTURED | Lighting calculations performed. Color = Shade Value * Texture Color|

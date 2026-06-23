@@ -7,7 +7,7 @@ This instructions assume that your current working directory is at the project r
 ### Configuring the project
 
 ```bash
-docker run --rm -v $(pwd):/src -u $(id -u):$(id -g) emscripten/emsdk emcmake cmake -DFW64_PLATFORM_WEB:STRING=ON -DFW64_BUILD_EXAMPLES:STRING=ON  -B /src/build_web
+docker run --rm -v $(pwd):/src -u $(id -u):$(id -g) emscripten/emsdk emcmake cmake -DFW64_PLATFORM_WEB:STRING=ON -B /src/build_web
 ```
 
 ### Build Assets
